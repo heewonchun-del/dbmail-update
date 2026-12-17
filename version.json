@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-17",
+  "notes": "DBMail 1.0.0 — 첫 정식 판입니다. 네이버, 다음, 지메일과 직접 입력한 IMAP 메일을 여러 계정으로 키보드와 스크린리더만으로 쓸 수 있습니다. 사용 설명서와 상황별 도움말, 개발 히스토리, 라이선스를 아홉 언어로 읽을 수 있고, 도움말 메뉴의 업데이트 확인으로 새 판을 받을 수 있습니다.",
+  "notes_ko": "DBMail 1.0.0 — 첫 정식 판입니다. 네이버, 다음, 지메일과 직접 입력한 IMAP 메일을 여러 계정으로 키보드와 스크린리더만으로 쓸 수 있습니다. 사용 설명서와 상황별 도움말, 개발 히스토리, 라이선스를 아홉 언어로 읽을 수 있고, 도움말 메뉴의 업데이트 확인으로 새 판을 받을 수 있습니다.",
+  "notes_en": "DBMail 1.0.0 — the first official release. Use Naver, Daum, Gmail and IMAP mail with several accounts, with only the keyboard and a screen reader. The user manual, context help, development history and license can be read in nine languages, and the Help menu's update check can fetch new versions.",
+  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v1.0.0/DBMail_Setup.exe",
+  "sha256": "053b46fef7462a12fbd9305dc5fcc1bd81d6b9ecfb1e5588f3918f4c02bcb5c3",
+  "reboot_required": false
+}
