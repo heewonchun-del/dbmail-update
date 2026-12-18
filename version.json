@@ -1,12 +1,12 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "date": "2026-12-18",
-  "notes": "DBMail 2.0.0 — 화면이 아홉 개 언어(한국어, 영어, 독일어, 프랑스어, 스페인어, 러시아어, 일본어, 중국어, 아랍어)로 나옵니다. 설정 탭의 「언어」에서 바꿉니다. 메일 메뉴와 도구 메뉴는 하위 메뉴로 정리했고, 설정 분류는 단추로 바뀌었습니다. 새 메일 확인 결과를 말로 알릴지 정하는 설정도 생겼습니다.",
-  "notes_ko": "DBMail 2.0.0 — 화면이 아홉 개 언어(한국어, 영어, 독일어, 프랑스어, 스페인어, 러시아어, 일본어, 중국어, 아랍어)로 나옵니다. 설정 탭의 「언어」에서 바꿉니다. 메일 메뉴와 도구 메뉴는 하위 메뉴로 정리했고, 설정 분류는 단추로 바뀌었습니다. 새 메일 확인 결과를 말로 알릴지 정하는 설정도 생겼습니다.",
-  "notes_en": "DBMail 2.0.0 — The screens now appear in nine languages (Korean, English, German, French, Spanish, Russian, Japanese, Chinese and Arabic). Change it under Language in the Settings tab. The Mail and Tools menus are organized into submenus, the setting categories are now buttons, and a new setting lets you choose whether the result of checking for new mail is announced by voice.",
-  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.0.0/DBMail_Setup.exe",
-  "sha256": "c6a1427d859b8e69d5c8194889b7e6d9b4feaaa2f95dce0803f1e75199642eaa",
-  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.0.0/DBMail_Setup_Patch.exe",
-  "patch_sha256": "e3b1d2bf228f6a0761405041a3c5dcabef3694ca3a289cf59daa0d569e3df601",
+  "notes": "DBMail 2.1.0 — 서식이 있는 메일을 쓰고 읽을 수 있습니다. 쓰기 창에서 Alt+Shift+M을 누르고 마크다운으로 쓰면 제목, 굵은 글씨, 목록, 표, 그림, 링크가 들어간 메일이 갑니다. 받은 HTML 메일은 글 형태로 읽거나 Ctrl+Shift+W로 웹 형태로 열어 스크린 리더의 제목, 링크, 표 이동 키로 읽을 수 있고, 마크다운으로 쓰인 글과 .md 첨부 파일도 같은 방법으로 읽습니다. 사용 설명서가 웹 문서로도 열립니다(F1, 텍스트로 읽기는 도움말 메뉴의 T). 저장된 메일은 서버 확인이 끝나기를 기다리지 않고 바로 열립니다. 웹 문서를 보여 주는 구성 요소(WebView2)가 없는 컴퓨터에는 업데이트 때 함께 설치합니다.",
+  "notes_ko": "DBMail 2.1.0 — 서식이 있는 메일을 쓰고 읽을 수 있습니다. 쓰기 창에서 Alt+Shift+M을 누르고 마크다운으로 쓰면 제목, 굵은 글씨, 목록, 표, 그림, 링크가 들어간 메일이 갑니다. 받은 HTML 메일은 글 형태로 읽거나 Ctrl+Shift+W로 웹 형태로 열어 스크린 리더의 제목, 링크, 표 이동 키로 읽을 수 있고, 마크다운으로 쓰인 글과 .md 첨부 파일도 같은 방법으로 읽습니다. 사용 설명서가 웹 문서로도 열립니다(F1, 텍스트로 읽기는 도움말 메뉴의 T). 저장된 메일은 서버 확인이 끝나기를 기다리지 않고 바로 열립니다. 웹 문서를 보여 주는 구성 요소(WebView2)가 없는 컴퓨터에는 업데이트 때 함께 설치합니다.",
+  "notes_en": "DBMail 2.1.0 — You can now write and read formatted mail. In the writing window, press Alt+Shift+M and write in Markdown, and the mail goes out with headings, bold text, lists, tables, pictures and links. You can read a received HTML mail in text form, or press Ctrl+Shift+W to open it in web form and use your screen reader's own keys to move by headings, links and tables. Text written in Markdown and .md attachments are read the same way. The user manual also opens as a web document (F1; T in the Help menu reads it as text). A mail that is already saved opens right away without waiting for the server check. The update also installs the component that shows web documents (WebView2) on computers that do not have it.",
+  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.1.0/DBMail_Setup.exe",
+  "sha256": "a438ae92fd008cf4e6a9316826a5a62599f78ddff51d08349987b53299239f23",
+  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.1.0/DBMail_Setup_Patch.exe",
+  "patch_sha256": "9984cef9f02e5fea151b7f9688413edd6386695206825df2d4c1d9f6ebcaeeef",
   "reboot_required": false
 }
