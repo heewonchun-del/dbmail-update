@@ -1,9 +1,9 @@
 {
   "version": "1.1.1",
   "date": "2026-12-18",
-  "notes": "DBMail 1.1.1 — 메일 본문 미리 받기가 처음부터 켜져 있어 새로 설치해도 메일이 바로 열립니다. 한 번에 받는 양이 200통으로 늘었고 모든 계정의 받은편지함 본문을 함께 받아 둡니다.",
-  "notes_ko": "DBMail 1.1.1 — 메일 본문 미리 받기가 처음부터 켜져 있어 새로 설치해도 메일이 바로 열립니다. 한 번에 받는 양이 200통으로 늘었고 모든 계정의 받은편지함 본문을 함께 받아 둡니다.",
-  "notes_en": "DBMail 1.1.1 — Saving mail text ahead of time is on from the start, so mail opens at once even after a new install. It now receives 200 mails at a time and saves the inbox text of every account.",
+  "notes": "DBMail 1.1.1 — 본문 미리 받기가 개선되었습니다. 한 번에 200통을 받고, 계정이 여럿이면 모든 계정의 받은편지함까지 받아 둡니다. 업데이트한 뒤 설정 탭의 「새 메일을 확인한 뒤 본문을 미리 받아 저장하기」가 켜져 있는지 확인하고, 꺼져 있으면 켜 두세요. 켜 두면 메일이 기다림 없이 바로 열립니다.",
+  "notes_ko": "DBMail 1.1.1 — 본문 미리 받기가 개선되었습니다. 한 번에 200통을 받고, 계정이 여럿이면 모든 계정의 받은편지함까지 받아 둡니다. 업데이트한 뒤 설정 탭의 「새 메일을 확인한 뒤 본문을 미리 받아 저장하기」가 켜져 있는지 확인하고, 꺼져 있으면 켜 두세요. 켜 두면 메일이 기다림 없이 바로 열립니다.",
+  "notes_en": "DBMail 1.1.1 — Saving mail text ahead of time is improved. It now receives 200 mails at a time and, with several accounts, the inbox of every account. After updating, check in the Settings tab that \"Fetch and save the bodies after checking for new mail\" is on, and turn it on if it is off. With it on, mail opens without waiting.",
   "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v1.1.1/DBMail_Setup.exe",
   "sha256": "9b6c6a5f9c1a2ca095ddb0cacb2a40d2eaf17aff418bd3ca7933ef98bb2edc72",
   "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v1.1.1/DBMail_Setup_Patch.exe",
