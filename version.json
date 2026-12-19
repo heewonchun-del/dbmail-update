@@ -1,12 +1,12 @@
 {
-  "version": "2.1.0",
-  "date": "2026-12-18",
-  "notes": "DBMail 2.1.0 — 서식이 있는 메일을 쓰고 읽을 수 있습니다. 쓰기 창에서 Alt+Shift+M을 누르고 마크다운으로 쓰면 제목, 굵은 글씨, 목록, 표, 그림, 링크가 들어간 메일이 갑니다. 받은 HTML 메일은 글 형태로 읽거나 Ctrl+Shift+W로 웹 형태로 열어 스크린 리더의 제목, 링크, 표 이동 키로 읽을 수 있고, 마크다운으로 쓰인 글과 .md 첨부 파일도 같은 방법으로 읽습니다. 사용 설명서가 웹 문서로도 열립니다(F1, 텍스트로 읽기는 도움말 메뉴의 T). 저장된 메일은 서버 확인이 끝나기를 기다리지 않고 바로 열립니다. 웹 문서를 보여 주는 구성 요소(WebView2)가 없는 컴퓨터에는 업데이트 때 함께 설치합니다.",
-  "notes_ko": "DBMail 2.1.0 — 서식이 있는 메일을 쓰고 읽을 수 있습니다. 쓰기 창에서 Alt+Shift+M을 누르고 마크다운으로 쓰면 제목, 굵은 글씨, 목록, 표, 그림, 링크가 들어간 메일이 갑니다. 받은 HTML 메일은 글 형태로 읽거나 Ctrl+Shift+W로 웹 형태로 열어 스크린 리더의 제목, 링크, 표 이동 키로 읽을 수 있고, 마크다운으로 쓰인 글과 .md 첨부 파일도 같은 방법으로 읽습니다. 사용 설명서가 웹 문서로도 열립니다(F1, 텍스트로 읽기는 도움말 메뉴의 T). 저장된 메일은 서버 확인이 끝나기를 기다리지 않고 바로 열립니다. 웹 문서를 보여 주는 구성 요소(WebView2)가 없는 컴퓨터에는 업데이트 때 함께 설치합니다.",
-  "notes_en": "DBMail 2.1.0 — You can now write and read formatted mail. In the writing window, press Alt+Shift+M and write in Markdown, and the mail goes out with headings, bold text, lists, tables, pictures and links. You can read a received HTML mail in text form, or press Ctrl+Shift+W to open it in web form and use your screen reader's own keys to move by headings, links and tables. Text written in Markdown and .md attachments are read the same way. The user manual also opens as a web document (F1; T in the Help menu reads it as text). A mail that is already saved opens right away without waiting for the server check. The update also installs the component that shows web documents (WebView2) on computers that do not have it.",
-  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.1.0/DBMail_Setup.exe",
-  "sha256": "a438ae92fd008cf4e6a9316826a5a62599f78ddff51d08349987b53299239f23",
-  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.1.0/DBMail_Setup_Patch.exe",
-  "patch_sha256": "9984cef9f02e5fea151b7f9688413edd6386695206825df2d4c1d9f6ebcaeeef",
+  "version": "2.2.0",
+  "date": "2026-12-20",
+  "notes": "DBMail 2.2.0 — 메일을 정리하고 챙기는 기능이 크게 늘었습니다. 뉴스레터는 Shift+Alt+U 한 번으로 수신 거부하고, 중요한 사람의 메일은 다른 소리로 먼저 알려 줍니다. 메일에 든 일정 초대를 읽고 바로 답할 수 있고, 메일을 정한 시각에 보내거나 나중에 다시 알려 달라고 할 수 있습니다. 압축 파일의 안을 미리 보고, 오디오 첨부는 압축 파일 안의 것까지 바로 재생합니다. 쓰던 메일 프로그램의 주소록을 가져오고, 마이크로소프트, 야후, 아이클라우드 같은 계정도 추가할 수 있습니다. 시작할 때 첫 메일이 되풀이해 읽히던 것도 줄었습니다.",
+  "notes_ko": "DBMail 2.2.0 — 메일을 정리하고 챙기는 기능이 크게 늘었습니다. 뉴스레터는 Shift+Alt+U 한 번으로 수신 거부하고, 중요한 사람의 메일은 다른 소리로 먼저 알려 줍니다. 메일에 든 일정 초대를 읽고 바로 답할 수 있고, 메일을 정한 시각에 보내거나 나중에 다시 알려 달라고 할 수 있습니다. 압축 파일의 안을 미리 보고, 오디오 첨부는 압축 파일 안의 것까지 바로 재생합니다. 쓰던 메일 프로그램의 주소록을 가져오고, 마이크로소프트, 야후, 아이클라우드 같은 계정도 추가할 수 있습니다. 시작할 때 첫 메일이 되풀이해 읽히던 것도 줄었습니다.",
+  "notes_en": "DBMail 2.2.0 — Many more ways to sort out and keep track of your mail. Unsubscribe from a newsletter with one press of Shift+Alt+U, and hear mail from important people first with a different sound. You can read a calendar invitation in a mail and answer it right away, send a mail at a time you choose, or ask to be reminded later. Preview the inside of a zip file, and play audio attachments right away, even those inside a zip file. Bring in the address book from the mail program you used before, and add accounts such as Microsoft, Yahoo and iCloud. The first mail is also no longer read out again and again when the program starts.",
+  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.2.0/DBMail_Setup.exe",
+  "sha256": "bc869357a0f22fe0f53498ef56145cb6a13c72d858ef73a8abeab4f2db2c64be",
+  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.2.0/DBMail_Setup_Patch.exe",
+  "patch_sha256": "4f01fe37bf75fec8c43c8cb5ef940bf1ad668d6fc268dc0eff60c7a85d72ea61",
   "reboot_required": false
 }
