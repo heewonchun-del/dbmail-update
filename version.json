@@ -1,12 +1,12 @@
 {
-  "version": "2.2.1",
-  "date": "2026-12-20",
-  "notes": "DBMail 2.2.1 — 보낸 메일을 더 잘 챙기도록 다듬었습니다. 아이클라우드, 에이오엘, 컴캐스트 같은 계정은 보낸 메일의 사본을 보낸편지함에 넣을 수 있고, 답장하면 원래 메일에 답장함 표시가 붙으며, 주소록에서 한 사람에게 메일 주소를 여럿 적을 수 있습니다. 모든 받은편지함 보기에서도 대화로 묶어 볼 수 있고, 계정 추가 창은 서비스마다 아이디 입력 방법을 읽어 줍니다.",
-  "notes_ko": "DBMail 2.2.1 — 보낸 메일을 더 잘 챙기도록 다듬었습니다. 아이클라우드, 에이오엘, 컴캐스트 같은 계정은 보낸 메일의 사본을 보낸편지함에 넣을 수 있고, 답장하면 원래 메일에 답장함 표시가 붙으며, 주소록에서 한 사람에게 메일 주소를 여럿 적을 수 있습니다. 모든 받은편지함 보기에서도 대화로 묶어 볼 수 있고, 계정 추가 창은 서비스마다 아이디 입력 방법을 읽어 줍니다.",
-  "notes_en": "DBMail 2.2.1 — Sent mail is looked after better. For accounts such as iCloud, AOL and Comcast, DBMail can put a copy of each sent mail in the Sent folder; when you reply, the original mail is marked as replied; and you can enter several mail addresses for one person in the address book. You can also group conversations in the all-inboxes view, and the add-account window reads out how to enter the ID for each service.",
-  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.2.1/DBMail_Setup.exe",
-  "sha256": "223f077ce06fb6268ec83c9271e2c5d2aca9c6f182814fe158d0810df17998c8",
-  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.2.1/DBMail_Setup_Patch.exe",
-  "patch_sha256": "50e75966b7be5b12459a8bb086e0f72d837b4bd07d47cfe3d2da6273c330af96",
+  "version": "2.3.0",
+  "date": "2026-12-21",
+  "notes": "DBMail 2.3.0 — 소리로 쓸 때 더 믿음직하고, 읽고 정리하는 길이 늘었습니다. 문서 첨부의 글을 바로 읽고, 메일마다 개인 메모를 붙이고, 알림이 귀찮은 대화를 음소거할 수 있습니다. 쓰던 메일은 자동으로 보관되고, 계정과 설정을 다른 컴퓨터로 옮길 수 있으며, 어느 창에서나 Alt+슬래시로 상태줄을 들을 수 있습니다.",
+  "notes_ko": "DBMail 2.3.0 — 소리로 쓸 때 더 믿음직하고, 읽고 정리하는 길이 늘었습니다. 문서 첨부의 글을 바로 읽고, 메일마다 개인 메모를 붙이고, 알림이 귀찮은 대화를 음소거할 수 있습니다. 쓰던 메일은 자동으로 보관되고, 계정과 설정을 다른 컴퓨터로 옮길 수 있으며, 어느 창에서나 Alt+슬래시로 상태줄을 들을 수 있습니다.",
+  "notes_en": "DBMail 2.3.0 — More dependable when you work by sound, with more ways to read and organize. Read the text of document attachments directly, attach a personal note to any mail, and mute conversations whose alerts are a nuisance. The mail you are writing is kept automatically, you can move your accounts and settings to another computer, and Alt+Slash reads the status line in any window.",
+  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.3.0/DBMail_Setup.exe",
+  "sha256": "4dd06b359a6a41401441112f50f75839c811f195343247698a190f117db87844",
+  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.3.0/DBMail_Setup_Patch.exe",
+  "patch_sha256": "bba78817a94240aabf1f76a0aefb0f7d0eb804087775c8b74fbed2e0a327b571",
   "reboot_required": false
 }
