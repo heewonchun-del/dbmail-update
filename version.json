@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
-  "date": "2026-12-21",
-  "notes": "DBMail 2.3.0 — 소리로 쓸 때 더 믿음직하고, 읽고 정리하는 길이 늘었습니다. 문서 첨부의 글을 바로 읽고, 메일마다 개인 메모를 붙이고, 알림이 귀찮은 대화를 음소거할 수 있습니다. 쓰던 메일은 자동으로 보관되고, 계정과 설정을 다른 컴퓨터로 옮길 수 있으며, 어느 창에서나 Alt+슬래시로 상태줄을 들을 수 있습니다.",
-  "notes_ko": "DBMail 2.3.0 — 소리로 쓸 때 더 믿음직하고, 읽고 정리하는 길이 늘었습니다. 문서 첨부의 글을 바로 읽고, 메일마다 개인 메모를 붙이고, 알림이 귀찮은 대화를 음소거할 수 있습니다. 쓰던 메일은 자동으로 보관되고, 계정과 설정을 다른 컴퓨터로 옮길 수 있으며, 어느 창에서나 Alt+슬래시로 상태줄을 들을 수 있습니다.",
-  "notes_en": "DBMail 2.3.0 — More dependable when you work by sound, with more ways to read and organize. Read the text of document attachments directly, attach a personal note to any mail, and mute conversations whose alerts are a nuisance. The mail you are writing is kept automatically, you can move your accounts and settings to another computer, and Alt+Slash reads the status line in any window.",
-  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.3.0/DBMail_Setup.exe",
-  "sha256": "4dd06b359a6a41401441112f50f75839c811f195343247698a190f117db87844",
-  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.3.0/DBMail_Setup_Patch.exe",
-  "patch_sha256": "bba78817a94240aabf1f76a0aefb0f7d0eb804087775c8b74fbed2e0a327b571",
+  "version": "2.4.0",
+  "date": "2026-12-23",
+  "notes": "DBMail 2.4.0 — 원할 때 AI의 도움을 받을 수 있고, 자주 쓰는 키가 더 편해졌습니다. Anthropic, Google Gemini, OpenAI의 서비스 키나 이 컴퓨터의 Ollama로 AI와 대화하고, 받은 메일을 번역해 듣고, 그림 첨부를 설명하거나 그림 속 글자를 읽게 할 수 있습니다. 쓰는 중에는 맞춤법 검사와 번역, 말로 하는 받아쓰기를 쓸 수 있습니다. AI는 처음에 꺼져 있고 켜기 전에는 아무것도 보내지 않습니다. Shift+Alt+D로 임시보관함을 바로 열 수 있고, 중요 인물 지정과 다시 알림 같은 키는 Shift 없이 Alt만으로 누를 수 있습니다.",
+  "notes_ko": "DBMail 2.4.0 — 원할 때 AI의 도움을 받을 수 있고, 자주 쓰는 키가 더 편해졌습니다. Anthropic, Google Gemini, OpenAI의 서비스 키나 이 컴퓨터의 Ollama로 AI와 대화하고, 받은 메일을 번역해 듣고, 그림 첨부를 설명하거나 그림 속 글자를 읽게 할 수 있습니다. 쓰는 중에는 맞춤법 검사와 번역, 말로 하는 받아쓰기를 쓸 수 있습니다. AI는 처음에 꺼져 있고 켜기 전에는 아무것도 보내지 않습니다. Shift+Alt+D로 임시보관함을 바로 열 수 있고, 중요 인물 지정과 다시 알림 같은 키는 Shift 없이 Alt만으로 누를 수 있습니다.",
+  "notes_en": "DBMail 2.4.0 — Get help from AI when you want it, with easier everyday keys. Use a service key for Anthropic, Google Gemini or OpenAI, or Ollama on this computer, to talk with AI, hear received mail translated, have picture attachments described, or have the text in pictures read. While writing you can use spell checking, translation and dictation by voice. AI is off at first and nothing is sent until you turn it on. Shift+Alt+D opens Drafts from anywhere, and keys such as VIP marking and Snooze now need only Alt, without Shift.",
+  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.4.0/DBMail_Setup.exe",
+  "sha256": "94785db6bea780da871c74046c38702dc20fcdb4ff0323a6eb76c2861ff9ee69",
+  "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.4.0/DBMail_Setup_Patch.exe",
+  "patch_sha256": "8d04453dc54cd472edafe2ffcf8e68d498a96d05e818236850d98ffadabc8095",
   "reboot_required": false
 }
