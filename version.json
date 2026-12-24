@@ -1,12 +1,19 @@
 {
-  "version": "2.4.0",
-  "date": "2026-12-23",
-  "notes": "DBMail 2.4.0 — 원할 때 AI의 도움을 받을 수 있고, 자주 쓰는 키가 더 편해졌습니다. Anthropic, Google Gemini, OpenAI의 서비스 키나 이 컴퓨터의 Ollama로 AI와 대화하고, 받은 메일을 번역해 듣고, 그림 첨부를 설명하거나 그림 속 글자를 읽게 할 수 있습니다. 쓰는 중에는 맞춤법 검사와 번역, 말로 하는 받아쓰기를 쓸 수 있습니다. AI는 처음에 꺼져 있고 켜기 전에는 아무것도 보내지 않습니다. Shift+Alt+D로 임시보관함을 바로 열 수 있고, 중요 인물 지정과 다시 알림 같은 키는 Shift 없이 Alt만으로 누를 수 있습니다.",
-  "notes_ko": "DBMail 2.4.0 — 원할 때 AI의 도움을 받을 수 있고, 자주 쓰는 키가 더 편해졌습니다. Anthropic, Google Gemini, OpenAI의 서비스 키나 이 컴퓨터의 Ollama로 AI와 대화하고, 받은 메일을 번역해 듣고, 그림 첨부를 설명하거나 그림 속 글자를 읽게 할 수 있습니다. 쓰는 중에는 맞춤법 검사와 번역, 말로 하는 받아쓰기를 쓸 수 있습니다. AI는 처음에 꺼져 있고 켜기 전에는 아무것도 보내지 않습니다. Shift+Alt+D로 임시보관함을 바로 열 수 있고, 중요 인물 지정과 다시 알림 같은 키는 Shift 없이 Alt만으로 누를 수 있습니다.",
-  "notes_en": "DBMail 2.4.0 — Get help from AI when you want it, with easier everyday keys. Use a service key for Anthropic, Google Gemini or OpenAI, or Ollama on this computer, to talk with AI, hear received mail translated, have picture attachments described, or have the text in pictures read. While writing you can use spell checking, translation and dictation by voice. AI is off at first and nothing is sent until you turn it on. Shift+Alt+D opens Drafts from anywhere, and keys such as VIP marking and Snooze now need only Alt, without Shift.",
-  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.4.0/DBMail_Setup.exe",
-  "sha256": "94785db6bea780da871c74046c38702dc20fcdb4ff0323a6eb76c2861ff9ee69",
+  "version": "2.4.1",
+  "date": "2026-12-24",
+  "notes": "DBMail 2.4.1 — AI 연결 설정에서 모델 목록 맨 끝의 「기타(직접 입력)」를 고르면 모델 이름을 직접 쓸 수 있습니다. 받아쓰기 안내에서 「이 안내를 다시 보지 않기」를 고를 수 있고, 규칙 편집하기를 Shift+Alt+E로 바로 열 수 있습니다. 네이버는 외부 프로그램에 애플리케이션 비밀번호를 쓰는 것으로 설명서를 바로잡았습니다.",
+  "notes_ko": "DBMail 2.4.1 — AI 연결 설정에서 모델 목록 맨 끝의 「기타(직접 입력)」를 고르면 모델 이름을 직접 쓸 수 있습니다. 받아쓰기 안내에서 「이 안내를 다시 보지 않기」를 고를 수 있고, 규칙 편집하기를 Shift+Alt+E로 바로 열 수 있습니다. 네이버는 외부 프로그램에 애플리케이션 비밀번호를 쓰는 것으로 설명서를 바로잡았습니다.",
+  "notes_en": "DBMail 2.4.1 — In the AI connection settings, choose \"Other (type a name)\" at the end of the model list to type a model name. In the dictation notice you can choose \"Do not show this notice again\", and Edit rules opens directly with Shift+Alt+E. The manual now says that Naver expects an application password for outside programs.",
+  "url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.4.1/DBMail_Setup.exe",
+  "sha256": "bec223522775dc6231e93176c736b59c39ad823fb953c41f4850a0ae14148172",
   "patch_url": "https://github.com/heewonchun-del/dbmail-update/releases/download/v2.4.0/DBMail_Setup_Patch.exe",
   "patch_sha256": "8d04453dc54cd472edafe2ffcf8e68d498a96d05e818236850d98ffadabc8095",
-  "reboot_required": false
+  "reboot_required": false,
+  "notes_de": "DBMail 2.4.1 — In den Einstellungen der KI-Verbindung können Sie am Ende der Modellliste „Andere (Name eingeben)“ wählen und einen Modellnamen eingeben. Im Diktat-Hinweis lässt sich „Diesen Hinweis nicht mehr anzeigen“ wählen, und Regeln bearbeiten öffnet sich direkt mit Umschalt+Alt+E. Das Handbuch sagt jetzt, dass Naver für externe Programme ein Anwendungspasswort erwartet.",
+  "notes_fr": "DBMail 2.4.1 — Dans les réglages de connexion IA, choisissez « Autre (saisir un nom) » à la fin de la liste des modèles pour saisir un nom de modèle. Dans l'avis de la dictée, vous pouvez choisir « Ne plus afficher cet avis », et Modifier les règles s'ouvre directement avec Maj+Alt+E. Le manuel précise maintenant que Naver attend un mot de passe d'application pour les programmes externes.",
+  "notes_es": "DBMail 2.4.1 — En los ajustes de conexión de IA, elija \"Otro (escribir nombre)\" al final de la lista de modelos para escribir un nombre de modelo. En el aviso del dictado puede elegir \"No volver a mostrar este aviso\", y Editar reglas se abre directamente con Mayús+Alt+E. El manual ahora indica que Naver espera una contraseña de aplicación para programas externos.",
+  "notes_ru": "DBMail 2.4.1 — В настройках подключения ИИ выберите в конце списка моделей «Другая (ввести имя)», чтобы ввести имя модели. В уведомлении о диктовке можно выбрать «Больше не показывать это уведомление», а «Изменить правила» открывается прямо клавишами Shift+Alt+E. В руководстве теперь сказано, что Naver ожидает пароль приложения для внешних программ.",
+  "notes_zh": "DBMail 2.4.1 — 在 AI 连接设置中，选择模型列表末尾的“其他(输入名称)”即可输入模型名称。在听写提示中可以选择“不再显示此提示”，“编辑规则”可用 Shift+Alt+E 直接打开。说明书现在注明，Naver 对外部程序需要使用应用密码。",
+  "notes_ja": "DBMail 2.4.1 — AI接続の設定で、モデル一覧の末尾の「その他(名前を入力)」を選ぶとモデル名を入力できます。音声入力の案内で「この案内を今後表示しない」を選べ、ルールの編集は Shift+Alt+E で直接開けます。Naver は外部プログラムにアプリパスワードを使うことを、説明書に明記しました。",
+  "notes_ar": "DBMail 2.4.1 — في إعدادات اتصال الذكاء الاصطناعي اختر «أخرى (اكتب اسمًا)» في نهاية قائمة النماذج لكتابة اسم النموذج. في تنبيه الإملاء يمكنك اختيار «عدم عرض هذا التنبيه مرة أخرى»، ويُفتح تعديل القواعد مباشرة بالمفاتيح Shift+Alt+E. يوضح الدليل الآن أن Naver تتوقع كلمة مرور تطبيق للبرامج الخارجية."
 }
